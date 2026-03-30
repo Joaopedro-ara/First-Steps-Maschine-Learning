@@ -1,0 +1,11 @@
+Bei den Lr_i1_under geht es darum erstmal Lineare regression einfaxch runter zu code meschanis ohne skitlearn
+hier haben wir auch einen underfetting, underfitting  entstehtr, wenn das Modell zu einfach ist, und die daten nicht mehr erffassen werden kann.
+
+ Bei Lr_i2 wird darum gehen das wir dann das undefitting  erstmal lassen und wir machen den modell aber
+ mit skit learn ist gängiger.
+
+ bei lr_i3 gehen wir mit der ersten lösung zu underfiitng das heißt hier werden wir das undefitting problem mit der
+ er erste lösung ausprobieren und das ist eine polynomielle regression.
+ Eine polynomielle regression bedeutet: bei der die Beziehung zwischen der unabhängigen Variable $x$ und der abhängigen
+  Variable y durch ein Polynom n-ten Grades angenähert wird, um nicht-lineare Muster in den Daten zu modellieren.
+  matehematische formel: y = a + b_1x + b_2x² + b_3x³ +...+ b_nx^n + eplison
